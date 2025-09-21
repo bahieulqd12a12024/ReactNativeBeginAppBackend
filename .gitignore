@@ -1,0 +1,7 @@
+.env
+node_modules/
+opensmile/
+uploads/
+history/
+.DS_Store
+opensmile/
